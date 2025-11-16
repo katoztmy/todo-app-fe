@@ -1,0 +1,12 @@
+query GetTodos {
+  todos {
+    id
+    title
+    completed
+    description
+    createdAt
+    updatedAt
+    dueDate
+  }
+}
+

@@ -1,0 +1,22 @@
+mutation CreateTodo($title: String!) {
+  createTodo(title: $title) {
+    id
+    title
+    completed
+  }
+}
+
+mutation UpdateTodo($id: ID!, $completed: Boolean!) {
+  updateTodo(id: $id, completed: $completed) {
+    id
+    title
+    completed
+  }
+}
+
+mutation DeleteTodo($id: ID!) {
+  deleteTodo(id: $id) {
+    id
+  }
+}
+

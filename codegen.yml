@@ -1,0 +1,9 @@
+schema: http://localhost:3000/graphql
+documents: 'graphql/**/*.graphql'
+generates:
+  ./gql/:
+    preset: client
+    plugins: []
+    config:
+      useTypeImports: true
+
